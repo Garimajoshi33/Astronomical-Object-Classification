@@ -18,20 +18,30 @@ Although these objects differ physically, the differences are not always obvious
 ---
 
 ## 📂 Project Structure
-Astronomical-Object-Classification
+
+```text
+Astronomical-Object-Classification/
 │
-├── data
-│ └── star_classification.csv
+├── data/
+│   └── star_classification.csv
 │
-├── notebooks
-│ └── astronomical_object_classification.ipynb
+├── notebooks/
+│   └── astronomical_object_classification.ipynb
 │
-├── models
-│ └── astronomical_object_classifier.pkl
+├── models/
+│   └── astronomical_object_classifier.pkl
+│
+├── output/
+│   ├── Astronomical_Object_Distribution.png
+│   ├── Confusion_Matrix.png
+│   ├── Feature_Correlation_Heatmap.png
+│   ├── Feature_Importance.png
+│   ├── Photometric_Feature_Distribution.png
+│   └── Redshift_Distribution.png
 │
 ├── requirements.txt
 └── README.md
-
+```
 
 ---
 
